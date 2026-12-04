@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "45.3.0"
+  version: "45.3.1"
 
 package:
   name: cantools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cantools/cantools-${{ version }}.tar.gz
-  sha256: e7cfa39bd0a9c75e3d57c04a9e37bf5b953b792d31f74a52c6ba0e5081f05d88
+  sha256: 87e3ba2e69f8536a168db8438e5a6076f5956d5db4991fb99144806e90022ae2
 
 build:
   number: 0
